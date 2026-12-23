@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-23)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17027](https://github.com/stdlib-js/stdlib/issues/17027)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`d9b0d4b`](https://github.com/stdlib-js/stdlib/commit/d9b0d4b276ea0c546d40300d3b8d4b0dff8c70c3) - **docs:** fix broken Markdown link [(#17731)](https://github.com/stdlib-js/stdlib/pull/17731) _(by AteeqhullaKhan)_
 -   [`a297305`](https://github.com/stdlib-js/stdlib/commit/a2973058c05b9d01c7045190a06568d4fefdf5c5) - **bench:** refactor to use string interpolation in `datasets` [(#11618)](https://github.com/stdlib-js/stdlib/pull/11618) _(by Karan Anand)_
 
 </details>
@@ -24,8 +37,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   AteeqhullaKhan
 -   Karan Anand
 
 </section>
